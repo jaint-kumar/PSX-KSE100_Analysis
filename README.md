@@ -33,8 +33,8 @@ Top sectors by median CAGR, risk vs return scatter, and top stocks by growth, wi
 - Interactive design: slicers, page navigator, custom theme
 
 ## Files
-- `PSX_KSE100_Analysis.pbix`: Power BI report (open with Power BI Desktop)
-- `PSX_KSE100_Analysis.pdf`: PDF export of all 4 pages
+- `PSX_KSE100_Analysis.pbix`: Power BI report 
+- `PSX_KSE100_Analysis.pdf`: PDF export of all 4 pages.
 - `PSX_Data/`: source data
 - `PSX_Theme.json`: custom colour theme
-- `images/`: dashboard screenshots
+- `images/`: dashboards
