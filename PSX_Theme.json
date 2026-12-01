@@ -1,0 +1,10 @@
+{
+  "name": "PSX Green Theme",
+  "dataColors": ["#0B6E4F", "#E07A1F", "#2E86AB", "#C0392B", "#7FB069", "#6C757D"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2933",
+  "tableAccent": "#0B6E4F",
+  "good": "#2E9E5B",
+  "bad": "#C0392B",
+  "neutral": "#E0A800"
+}
